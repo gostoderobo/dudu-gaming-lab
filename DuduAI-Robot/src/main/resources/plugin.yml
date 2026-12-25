@@ -1,0 +1,15 @@
+name: DuduAI
+version: 1.0.0
+main: br.com.duduai.DuduAIPlugin
+api-version: '26.4'
+description: Robo companheiro Dudu AI para Paper.
+author: Dudu
+commands:
+  dudu:
+    description: Controla o robo Dudu AI.
+    usage: /dudu <criar|seguir|parar|vir|remover|ajuda>
+    permission: duduai.use
+permissions:
+  duduai.use:
+    description: Permite controlar o Dudu AI.
+    default: true
